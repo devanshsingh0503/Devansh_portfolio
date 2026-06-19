@@ -1047,7 +1047,7 @@
   <h2 class="section-title reveal reveal-delay-1">Things I've<br>shipped.</h2>
 
   <div class="projects-grid">
-    <article class="project-card tilt-card reveal reveal-delay-1">
+    <article class="project-card reveal reveal-delay-1">
       <div class="project-highlight"></div>
       <div class="project-num">
         01 / Meeting AI
@@ -1064,12 +1064,12 @@
         <span class="tech-chip">Inngest</span>
       </div>
       <div class="project-links">
-        <a href="https://meeting-ai-rosy.vercel.app/" class="project-link">Live ↗</a>
-        <a href="https://github.com/devanshsingh0503/MEET-AI" class="project-link">GitHub ↗</a>
+        <a href="https://meeting-ai-rosy.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live ↗</a>
+        <a href="https://github.com/devanshsingh0503/MEET-AI" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
       </div>
     </article>
 
-    <article class="project-card tilt-card reveal reveal-delay-2">
+    <article class="project-card reveal reveal-delay-2">
       <div class="project-highlight"></div>
       <div class="project-num">
         02 / MediNexus
@@ -1085,12 +1085,12 @@
         <span class="tech-chip">Vercel</span>
       </div>
       <div class="project-links">
-        <a href="https://medi-nexus-ruddy.vercel.app/" class="project-link">Live ↗</a>
-        <a href="https://github.com/devanshsingh0503/Medinexus" class="project-link">GitHub ↗</a>
+        <a href="https://medi-nexus-ruddy.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live ↗</a>
+        <a href="https://github.com/devanshsingh0503/Medinexus" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
       </div>
     </article>
 
-    <article class="project-card tilt-card reveal reveal-delay-3">
+    <article class="project-card reveal reveal-delay-3">
       <div class="project-highlight"></div>
       <div class="project-num">
         03 / Dashify
@@ -1106,8 +1106,8 @@
         <span class="tech-chip">Production</span>
       </div>
       <div class="project-links">
-        <a href="https://dashifyservices.in" class="project-link">Live ↗</a>
-        <a href="https://github.com/devanshsingh0503/Dashify" class="project-link">GitHub ↗</a>
+        <a href="https://dashifyservices.in" target="_blank" rel="noopener noreferrer" class="project-link">Live ↗</a>
+        <a href="https://github.com/devanshsingh0503/Dashify" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
       </div>
     </article>
   </div>
@@ -1204,15 +1204,6 @@
     });
     card.addEventListener('mouseleave', () => {
       card.style.transform = 'translateY(0) rotateX(0) rotateY(0)';
-    });
-  });
-
-  // Project action buttons: keep navigation reliable inside animated cards.
-  document.querySelectorAll('.project-link').forEach(link => {
-    link.addEventListener('click', e => {
-      e.preventDefault();
-      e.stopPropagation();
-      window.location.assign(link.href);
     });
   });
 
