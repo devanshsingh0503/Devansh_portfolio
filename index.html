@@ -556,6 +556,7 @@
     background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(92,107,255,0.06), transparent 60%);
     opacity: 0;
     transition: opacity 0.3s;
+    pointer-events: none;
   }
   .project-card:hover::before { opacity: 1; }
   .project-card:hover {
@@ -565,6 +566,8 @@
   }
 
   .project-num {
+    position: relative;
+    z-index: 1;
     font-family: 'DM Mono', monospace;
     font-size: 0.7rem;
     color: var(--muted2);
@@ -586,6 +589,8 @@
   }
 
   .project-name {
+    position: relative;
+    z-index: 1;
     font-family: 'Syne', sans-serif;
     font-weight: 700;
     font-size: 1.4rem;
@@ -594,6 +599,8 @@
   }
 
   .project-desc {
+    position: relative;
+    z-index: 1;
     font-size: 0.9rem;
     color: var(--muted);
     line-height: 1.7;
@@ -601,6 +608,8 @@
   }
 
   .project-tech {
+    position: relative;
+    z-index: 1;
     display: flex;
     flex-wrap: wrap;
     gap: 0.4rem;
@@ -617,6 +626,8 @@
   }
 
   .project-links {
+    position: relative;
+    z-index: 2;
     display: flex;
     flex-wrap: wrap;
     gap: 0.65rem;
@@ -624,6 +635,8 @@
   }
 
   .project-link {
+    position: relative;
+    z-index: 3;
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
@@ -1051,8 +1064,8 @@
         <span class="tech-chip">Inngest</span>
       </div>
       <div class="project-links">
-        <a href="https://meeting-ai-rosy.vercel.app/" target="_blank" rel="noopener" class="project-link">Live ↗</a>
-        <a href="https://github.com/devanshsingh0503/meeting-AI" target="_blank" rel="noopener" class="project-link">GitHub ↗</a>
+        <a href="https://meeting-ai-rosy.vercel.app/" class="project-link">Live ↗</a>
+        <a href="https://github.com/devanshsingh0503/meeting-AI" class="project-link">GitHub ↗</a>
       </div>
     </article>
 
@@ -1072,8 +1085,8 @@
         <span class="tech-chip">Vercel</span>
       </div>
       <div class="project-links">
-        <a href="https://medi-nexus-ruddy.vercel.app/" target="_blank" rel="noopener" class="project-link">Live ↗</a>
-        <a href="https://github.com/devanshsingh0503/Medinexus" target="_blank" rel="noopener" class="project-link">GitHub ↗</a>
+        <a href="https://medi-nexus-ruddy.vercel.app/" class="project-link">Live ↗</a>
+        <a href="https://github.com/devanshsingh0503/Medinexus" class="project-link">GitHub ↗</a>
       </div>
     </article>
 
@@ -1093,8 +1106,8 @@
         <span class="tech-chip">Production</span>
       </div>
       <div class="project-links">
-        <a href="https://dashifyservices.in" target="_blank" rel="noopener" class="project-link">Live ↗</a>
-        <a href="https://github.com/devanshsingh0503/Dashify" target="_blank" rel="noopener" class="project-link">GitHub ↗</a>
+        <a href="https://dashifyservices.in" class="project-link">Live ↗</a>
+        <a href="https://github.com/devanshsingh0503/Dashify" class="project-link">GitHub ↗</a>
       </div>
     </article>
   </div>
