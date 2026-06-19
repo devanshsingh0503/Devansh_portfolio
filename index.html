@@ -1207,6 +1207,15 @@
     });
   });
 
+  // Project action buttons: keep navigation reliable inside animated cards.
+  document.querySelectorAll('.project-link').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      e.stopPropagation();
+      window.location.assign(link.href);
+    });
+  });
+
   // Animated counter for hero stats
   function animateCount(el, end, suffix, decimals = 0) {
     let start = 0;
