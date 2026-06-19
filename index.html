@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Devansh Singh — Full Stack Developer</title>
+<meta name="description" content="Devansh Singh is a Full Stack Developer building production-grade web applications with React, Next.js, Node.js, REST APIs, and cloud deployment.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Cabinet+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -543,7 +544,7 @@
     position: relative;
     overflow: hidden;
     transition: transform 0.4s cubic-bezier(0.22,1,0.36,1), border-color 0.3s, box-shadow 0.4s;
-    cursor: pointer;
+    cursor: default;
     text-decoration: none;
     display: block;
     color: inherit;
@@ -613,6 +614,36 @@
     font-size: 0.68rem;
     color: var(--accent);
     letter-spacing: 0.04em;
+  }
+
+  .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.4rem;
+  }
+
+  .project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.45rem 0.8rem;
+    border: 1px solid var(--border2);
+    border-radius: 8px;
+    color: var(--text);
+    text-decoration: none;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.05em;
+    transition: color 0.3s, border-color 0.3s, background 0.3s, transform 0.2s;
+    cursor: pointer;
+  }
+
+  .project-link:hover {
+    color: var(--accent3);
+    border-color: rgba(0,212,170,0.35);
+    background: rgba(0,212,170,0.08);
+    transform: translateY(-2px);
   }
 
   .project-highlight {
@@ -827,9 +858,9 @@
       <span class="name-line">Devansh</span>
       <span class="name-line name-accent">Singh</span>
     </h1>
-    <p class="hero-title">// Full Stack Developer — React · Node · TypeScript</p>
+    <p class="hero-title">// Full Stack Developer — Next.js · Node.js · AI Apps</p>
     <p class="hero-desc">
-      Building scalable web applications with a focus on performance, clean architecture, and exceptional user experiences. Currently at <strong>Computer Society of India</strong>.
+      Building production-grade web applications with React.js, Next.js, Node.js, REST APIs, and cloud deployment. Currently creating scalable systems at <strong>Computer Society of India</strong>.
     </p>
     <div class="hero-actions">
       <a href="#projects" class="btn-primary">View Projects →</a>
@@ -848,12 +879,12 @@
       <span class="stat-label">Live Projects</span>
     </div>
     <div class="stat-item">
-      <span class="stat-num">73%</span>
-      <span class="stat-label">CGPA</span>
+      <span class="stat-num">73.41%</span>
+      <span class="stat-label">Current %</span>
     </div>
     <div class="stat-item">
-      <span class="stat-num">∞</span>
-      <span class="stat-label">Drive</span>
+      <span class="stat-num">19</span>
+      <span class="stat-label">Agile Team</span>
     </div>
   </div>
 </section>
@@ -865,11 +896,13 @@
     <span class="marquee-item">Next.js</span>
     <span class="marquee-item">Node.js</span>
     <span class="marquee-item">TypeScript</span>
+    <span class="marquee-item">OpenAI API</span>
     <span class="marquee-item">MongoDB</span>
     <span class="marquee-item">Redis</span>
+    <span class="marquee-item">PostgreSQL</span>
     <span class="marquee-item">Docker</span>
     <span class="marquee-item">AWS</span>
-    <span class="marquee-item">Solidity</span>
+    <span class="marquee-item">WebRTC</span>
     <span class="marquee-item">REST APIs</span>
     <span class="marquee-item">CI/CD</span>
     <span class="marquee-item">Tailwind CSS</span>
@@ -877,11 +910,13 @@
     <span class="marquee-item">Next.js</span>
     <span class="marquee-item">Node.js</span>
     <span class="marquee-item">TypeScript</span>
+    <span class="marquee-item">OpenAI API</span>
     <span class="marquee-item">MongoDB</span>
     <span class="marquee-item">Redis</span>
+    <span class="marquee-item">PostgreSQL</span>
     <span class="marquee-item">Docker</span>
     <span class="marquee-item">AWS</span>
-    <span class="marquee-item">Solidity</span>
+    <span class="marquee-item">WebRTC</span>
     <span class="marquee-item">REST APIs</span>
     <span class="marquee-item">CI/CD</span>
     <span class="marquee-item">Tailwind CSS</span>
@@ -895,10 +930,10 @@
     <div>
       <h2 class="section-title reveal reveal-delay-1">What I<br>work with.</h2>
       <p class="about-text reveal reveal-delay-2">
-        I'm a <strong>Full Stack Developer</strong> pursuing B.Tech in Information Technology at AKGEC, Ghaziabad. I love turning ideas into production-ready applications.
+        I'm a <strong>Full Stack Developer</strong> pursuing B.Tech in Information Technology at AKGEC, Ghaziabad. I build responsive, scalable, production-ready web applications.
       </p>
       <p class="about-text reveal reveal-delay-3">
-        From crafting <strong>pixel-perfect UIs</strong> to architecting <strong>scalable backends</strong> — I care about performance, clean code, and the experience users have.
+        From crafting <strong>polished UIs</strong> to integrating <strong>REST APIs, AI workflows, and cloud deployments</strong> — I care about performance, clean code, and the experience users have.
       </p>
     </div>
     <div class="skill-categories reveal reveal-delay-2">
@@ -911,6 +946,7 @@
           <span class="skill-tag">Tailwind CSS</span>
           <span class="skill-tag">HTML5</span>
           <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">Responsive Design</span>
         </div>
       </div>
       <div>
@@ -919,6 +955,7 @@
           <span class="skill-tag">Node.js</span>
           <span class="skill-tag">Express.js</span>
           <span class="skill-tag">RESTful APIs</span>
+          <span class="skill-tag">JWT Authentication</span>
         </div>
       </div>
       <div>
@@ -926,6 +963,7 @@
         <div class="skill-tags">
           <span class="skill-tag">MongoDB</span>
           <span class="skill-tag">Redis</span>
+          <span class="skill-tag">PostgreSQL</span>
         </div>
       </div>
       <div>
@@ -943,9 +981,9 @@
         <div class="skill-cat-label">Languages</div>
         <div class="skill-tags">
           <span class="skill-tag">JavaScript</span>
-          <span class="skill-tag">C/C++</span>
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">Solidity</span>
+          <span class="skill-tag">TypeScript</span>
+          <span class="skill-tag">C</span>
+          <span class="skill-tag">C++</span>
         </div>
       </div>
     </div>
@@ -967,9 +1005,9 @@
       </div>
     </div>
     <ul class="exp-bullets">
-      <li>Contributed to building scalable web applications in a 19-member agile team, focusing on frontend architecture and API integration.</li>
-      <li>Developed responsive UI components and improved mobile usability across multiple production projects.</li>
-      <li>Optimized performance and enhanced user experience across production systems.</li>
+      <li>Developed and maintained scalable full-stack web applications within a 19-member agile development team.</li>
+      <li>Built reusable React.js UI components, improving mobile responsiveness and usability across production systems.</li>
+      <li>Optimized application performance through code splitting and lazy loading, reducing page load latency.</li>
     </ul>
   </div>
 
@@ -996,54 +1034,69 @@
   <h2 class="section-title reveal reveal-delay-1">Things I've<br>shipped.</h2>
 
   <div class="projects-grid">
-    <a href="https://github.com/devanshsingh0503" target="_blank" class="project-card tilt-card reveal reveal-delay-1">
+    <article class="project-card tilt-card reveal reveal-delay-1">
       <div class="project-highlight"></div>
       <div class="project-num">
-        01 / TalentTrack
-        <span class="project-arrow">↗</span>
+        01 / Meeting AI
       </div>
-      <div class="project-metric">-35% load time</div>
-      <div class="project-name">TalentTrack</div>
-      <p class="project-desc">A full-stack interview management platform with recruiter dashboards, candidate workflows, and real-time data streaming. Reusable React components boosted development efficiency by 30%.</p>
+      <div class="project-metric">Realtime AI</div>
+      <div class="project-name">Meeting AI</div>
+      <p class="project-desc">A full-stack AI meeting assistant with real-time voice interaction, live video/audio calls, automated recordings, transcription, post-call summaries, transcript search, playback, and AI-powered meeting Q&A.</p>
+      <div class="project-tech">
+        <span class="tech-chip">Next.js</span>
+        <span class="tech-chip">Node.js</span>
+        <span class="tech-chip">OpenAI Realtime API</span>
+        <span class="tech-chip">WebRTC</span>
+        <span class="tech-chip">Stream SDK</span>
+        <span class="tech-chip">Inngest</span>
+      </div>
+      <div class="project-links">
+        <a href="https://meeting-ai-rosy.vercel.app/" target="_blank" rel="noopener" class="project-link">Live ↗</a>
+        <a href="https://github.com/devanshsingh0503/meeting-AI" target="_blank" rel="noopener" class="project-link">GitHub ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card tilt-card reveal reveal-delay-2">
+      <div class="project-highlight"></div>
+      <div class="project-num">
+        02 / MediNexus
+      </div>
+      <div class="project-metric">Live scheduling</div>
+      <div class="project-name">MediNexus</div>
+      <p class="project-desc">A full-stack healthcare appointment platform where patients can book and manage doctor appointments in real time, backed by authentication, doctor scheduling APIs, and responsive Tailwind CSS screens.</p>
       <div class="project-tech">
         <span class="tech-chip">React.js</span>
         <span class="tech-chip">Node.js</span>
         <span class="tech-chip">REST APIs</span>
-        <span class="tech-chip">Real-time</span>
+        <span class="tech-chip">Tailwind CSS</span>
+        <span class="tech-chip">Vercel</span>
       </div>
-    </a>
+      <div class="project-links">
+        <a href="https://medi-nexus-ruddy.vercel.app/" target="_blank" rel="noopener" class="project-link">Live ↗</a>
+        <a href="https://github.com/devanshsingh0503/Medinexus" target="_blank" rel="noopener" class="project-link">GitHub ↗</a>
+      </div>
+    </article>
 
-    <a href="https://dashifyservices.in" target="_blank" class="project-card tilt-card reveal reveal-delay-2">
+    <article class="project-card tilt-card reveal reveal-delay-3">
       <div class="project-highlight"></div>
       <div class="project-num">
-        02 / Dashify
-        <span class="project-arrow">↗</span>
+        03 / Dashify
+        <span class="project-arrow">UX</span>
       </div>
       <div class="project-name">Dashify</div>
-      <p class="project-desc">A production-ready business services website deployed live at dashifyservices.in. Optimized page load speed and ensured seamless cross-device compatibility with polished UI/UX.</p>
+      <p class="project-desc">A production-ready business services website with optimized UI/UX, cross-browser compatibility, responsive layouts, compressed assets, and fast page load performance across devices.</p>
       <div class="project-tech">
         <span class="tech-chip">HTML</span>
         <span class="tech-chip">CSS</span>
         <span class="tech-chip">JavaScript</span>
+        <span class="tech-chip">Performance</span>
         <span class="tech-chip">Production</span>
       </div>
-    </a>
-
-    <a href="https://github.com/devanshsingh0503" target="_blank" class="project-card tilt-card reveal reveal-delay-3">
-      <div class="project-highlight"></div>
-      <div class="project-num">
-        03 / Clinic Frontend
-        <span class="project-arrow">↗</span>
+      <div class="project-links">
+        <a href="https://dashifyservices.in" target="_blank" rel="noopener" class="project-link">Live ↗</a>
+        <a href="https://github.com/devanshsingh0503/Dashify" target="_blank" rel="noopener" class="project-link">GitHub ↗</a>
       </div>
-      <div class="project-metric">Real-time sync</div>
-      <div class="project-name">Clinic Frontend</div>
-      <p class="project-desc">A responsive healthcare appointment system enabling real-time doctor scheduling. Features form validation, improved usability, and backend API integration for live data synchronization.</p>
-      <div class="project-tech">
-        <span class="tech-chip">React.js</span>
-        <span class="tech-chip">API Integration</span>
-        <span class="tech-chip">Healthcare</span>
-      </div>
-    </a>
+    </article>
   </div>
 </section>
 
@@ -1055,7 +1108,7 @@
       Let's build<br>something <span>great</span>.
     </h2>
     <p class="contact-sub reveal reveal-delay-2">
-      Currently open to full-time roles, freelance projects, and interesting collabs. Drop me a message — I respond fast.
+      Currently open to full-time full-stack roles, freelance builds, and AI-powered web projects. Drop me a message — I respond fast.
     </p>
     <div class="contact-links reveal reveal-delay-3">
       <a href="mailto:dsingh05032004@gmail.com" class="contact-link">
@@ -1078,7 +1131,7 @@
 </section>
 
 <footer>
-  <span class="footer-copy">© 2025 Devansh Singh. Built with passion.</span>
+  <span class="footer-copy">© 2026 Devansh Singh. Built with passion.</span>
   <span class="footer-status">
     <span class="status-dot"></span>
     Open to work
@@ -1142,13 +1195,13 @@
   });
 
   // Animated counter for hero stats
-  function animateCount(el, end, suffix) {
+  function animateCount(el, end, suffix, decimals = 0) {
     let start = 0;
     const step = end / 40;
     const timer = setInterval(() => {
       start += step;
-      if (start >= end) { el.textContent = end + suffix; clearInterval(timer); return; }
-      el.textContent = Math.floor(start) + suffix;
+      if (start >= end) { el.textContent = end.toFixed(decimals) + suffix; clearInterval(timer); return; }
+      el.textContent = start.toFixed(decimals) + suffix;
     }, 30);
   }
 
@@ -1156,8 +1209,8 @@
   const heroObs = new IntersectionObserver(entries => {
     if (entries[0].isIntersecting) {
       document.querySelectorAll('.stat-num').forEach((el, i) => {
-        const vals = [[3, '+'], [73, '%'], [null, '∞']];
-        if (vals[i][0]) animateCount(el, vals[i][0], vals[i][1]);
+        const vals = [[3, '+', 0], [73.41, '%', 2], [19, '', 0]];
+        if (vals[i][0]) animateCount(el, vals[i][0], vals[i][1], vals[i][2]);
       });
       heroObs.disconnect();
     }
